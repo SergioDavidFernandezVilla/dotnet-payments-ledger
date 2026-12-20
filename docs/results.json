@@ -1,0 +1,102 @@
+{
+  "k6_vus": 20,
+  "sql": "SQL Server 2022 Developer",
+  "rabbit": "RabbitMQ 4.1",
+  "unique": [
+    {
+      "http_requests": 1000,
+      "rps": 315.81,
+      "ms": {
+        "med": 58.455,
+        "p(95)": 120.361,
+        "p(99)": 176.318
+      },
+      "launch_to_balanced_receipt_s": 11.318,
+      "payments": 1000,
+      "entries": 2000,
+      "net": 0,
+      "unbalanced": 0,
+      "pending": 0,
+      "receipts": 1000
+    },
+    {
+      "http_requests": 1000,
+      "rps": 311.28,
+      "ms": {
+        "med": 58.295,
+        "p(95)": 120.327,
+        "p(99)": 207.586
+      },
+      "launch_to_balanced_receipt_s": 10.701,
+      "payments": 1000,
+      "entries": 2000,
+      "net": 0,
+      "unbalanced": 0,
+      "pending": 0,
+      "receipts": 1000
+    },
+    {
+      "http_requests": 1000,
+      "rps": 315.79,
+      "ms": {
+        "med": 55.873,
+        "p(95)": 118.153,
+        "p(99)": 208.951
+      },
+      "launch_to_balanced_receipt_s": 10.796,
+      "payments": 1000,
+      "entries": 2000,
+      "net": 0,
+      "unbalanced": 0,
+      "pending": 0,
+      "receipts": 1000
+    }
+  ],
+  "duplicate_http": {
+    "http_requests": 1000,
+    "rps": 8179.01,
+    "ms": {
+      "med": 2.0,
+      "p(95)": 3.001,
+      "p(99)": 11.497
+    },
+    "launch_to_balanced_receipt_s": 0.314,
+    "payments": 1,
+    "entries": 2,
+    "net": 0,
+    "unbalanced": 0,
+    "pending": 0,
+    "receipts": 1
+  },
+  "rabbit_offline": {
+    "http_requests": 200,
+    "rps": 420.81,
+    "ms": {
+      "p(95)": 100.251,
+      "p(99)": 116.112,
+      "med": 36.537
+    },
+    "launch_to_balanced_receipt_s": null,
+    "payments": 200,
+    "entries": 400,
+    "net": 0,
+    "unbalanced": 0,
+    "pending": 200,
+    "receipts": 0
+  },
+  "restart_to_verified_s": 7.549,
+  "after_restart": {
+    "payments": 200,
+    "entries": 400,
+    "net": 0,
+    "unbalanced": 0,
+    "pending": 0,
+    "receipts": 200
+  },
+  "duplicate_amqp": {
+    "messages_sent": 100,
+    "remaining_messages": 0,
+    "receipts": 1
+  },
+  "median_p95_ms": 120.327
+}

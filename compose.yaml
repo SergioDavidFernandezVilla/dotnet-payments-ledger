@@ -1,0 +1,23 @@
+services:
+  sql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: ${LEDGER_SQL_PASSWORD:?set LEDGER_SQL_PASSWORD}
+    ports:
+      - "127.0.0.1:15498:1433"
+    volumes:
+      - sql-data:/var/opt/mssql
+  rabbit:
+    image: rabbitmq:4.1-alpine
+    environment:
+      RABBITMQ_DEFAULT_USER: ledger
+      RABBITMQ_DEFAULT_PASS: ${LEDGER_RABBIT_PASSWORD:?set LEDGER_RABBIT_PASSWORD}
+    ports:
+      - "127.0.0.1:15698:5672"
+    volumes:
+      - rabbit-data:/var/lib/rabbitmq
+volumes:
+  sql-data:
+  rabbit-data:
